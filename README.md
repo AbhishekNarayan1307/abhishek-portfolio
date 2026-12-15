@@ -1,34 +1,37 @@
-# Abhishek Narayan: Portfolio
+# Abhishek Narayan - Portfolio
 
-A minimal, dark portfolio site. Plain HTML, CSS, and JavaScript, so there is nothing to install.
+Personal portfolio for my work in machine learning, NLP, LLM applications, and AI systems. The site brings together selected projects, research, experience, skills, and contact details.
 
-## Run it locally
+[View the live portfolio](https://abhisheknarayanportfolio.vercel.app)
 
-1. Open this folder in VS Code (`File > Open Folder`).
-2. Install the **Live Server** extension (by Ritwick Dey).
-3. Right-click `index.html` and choose **Open with Live Server**.
+## Featured work
 
-Or just double-click `index.html` to open it in your browser.
+- **Kaushal-Konnect** - a service booking and cooperative management platform built with React, FastAPI, PostgreSQL, and Docker.
+- **Mental Health Support Assistant** - an NLP conversational assistant developed for the Smart India Hackathon.
+- **Baseline LLM vs. RAG** - an evaluation project comparing baseline and retrieval-augmented responses.
+- **Perovskite solar cell research** - peer-reviewed work published in *Physica Scripta*. [View publication](https://doi.org/10.1088/1402-4896/adf3fc)
 
-## Structure
+## Built with
 
+HTML, CSS, and vanilla JavaScript. The site is static and has no package installation or build step.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder with any static web server. For example, in VS Code you can use the Live Server extension.
+
+## Publish
+
+This repository can be hosted as a static site with GitHub Pages, Netlify, or another static hosting provider.
+
+## Repository structure
+
+```text
+.
+|-- index.html
+|-- css/
+|   `-- style.css
+|-- js/
+|   `-- main.js
+`-- assets/
+    `-- Abhishek_Narayan_Resume.pdf
 ```
-abhishek-portfolio/
-├── index.html          # All content and sections
-├── css/style.css       # Theme, layout, responsive rules
-├── js/main.js          # Navbar, mobile menu, scroll reveal
-└── assets/
-    └── Abhishek_Narayan_Resume.pdf
-```
-
-## Customizing
-
-- **Colors:** edit the `:root` variables at the top of `css/style.css`. The accent is `--accent` (currently gold, `#f2c230`).
-- **Content:** edit `index.html`. Each project is one `<article class="card project">` block.
-- **Resume:** replace `assets/Abhishek_Narayan_Resume.pdf` with a new file of the same name.
-- **Project in progress:** change the status badge from `In Progress` to `Completed` when it's done.
-
-## Deploy free
-
-- **GitHub Pages:** push to a repo, then Settings > Pages > deploy from `main`.
-- **Netlify / Vercel:** drag the folder into the dashboard, or connect the repo.
