@@ -1,29 +1,27 @@
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Navbar border on scroll
+// Navbar shadow on scroll
 const navbar = document.getElementById("navbar");
 window.addEventListener("scroll", () => {
   navbar.classList.toggle("scrolled", window.scrollY > 40);
-});
+}, { passive: true });
 
-// Mobile menu toggle
+// Mobile menu
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = menuToggle.classList.toggle("open");
-  navLinks.classList.toggle("open", isOpen);
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
+function setMenu(open) {
+  menuToggle.classList.toggle("open", open);
+  navLinks.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+}
 
-// Close mobile menu when a link is clicked
+menuToggle.addEventListener("click", () => {
+  setMenu(!navLinks.classList.contains("open"));
+});
 navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    menuToggle.classList.remove("open");
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
+  link.addEventListener("click", () => setMenu(false));
 });
 
 // Reveal sections on scroll

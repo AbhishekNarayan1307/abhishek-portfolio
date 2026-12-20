@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abhishek Narayan | ML & AI Systems</title>
-  <meta name="description" content="Abhishek Narayan - Final-year ECE student working on machine learning, NLP, LLMs and RAG systems.">
+  <title>Abhishek Narayan | Software & AI Engineer</title>
+  <meta name="description" content="Abhishek Narayan: final-year ECE student building full-stack and AI/ML systems with Python, FastAPI, React, and RAG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="navbar" id="navbar">
     <a href="#top" class="logo">AN<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <nav class="nav-links" id="navLinks">
@@ -20,6 +23,7 @@
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
+      <a href="assets/Abhishek_Narayan_Resume.pdf" download class="nav-cta">Resume</a>
     </nav>
   </header>
 
@@ -27,102 +31,111 @@
 
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow">// ECE undergrad · NSUT Delhi</p>
-      <h1>Abhishek <span class="accent">Narayan</span></h1>
-      <p class="typing">
-        <span>Machine Learning</span> · <span>NLP</span> · <span>LLMs</span> · <span>RAG</span>
-      </p>
-      <p class="hero-sub">
-        I build intelligent systems: from materials simulation and research to FastAPI backends,
-        Dockerized apps, and retrieval-augmented LLM pipelines.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="assets/Abhishek_Narayan_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+      <div class="hero-inner">
+        <p class="eyebrow">Final-year B.Tech ECE · NSUT Delhi</p>
+        <h1>Hi, I'm <span class="gradient-text">Abhishek Narayan</span></h1>
+        <p class="role">Software Engineer &amp; AI/ML Engineer in the making</p>
+        <p class="hero-sub">
+          I build full-stack applications and AI systems: FastAPI backends, React frontends,
+          RAG pipelines with LangChain and ChromaDB, and Dockerized deployments.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/Abhishek_Narayan_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/abhisheknarayan13/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://github.com/AbhishekNarayan1307" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://leetcode.com/u/Abhishek__Narayan/" target="_blank" rel="noopener" aria-label="LeetCode">LeetCode</a>
+        </div>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down">&#8964;</a>
+
+      <aside class="hero-card" aria-label="Quick facts">
+        <div class="hero-card-row"><span>Currently</span><strong>B.Tech ECE, NSUT</strong></div>
+        <div class="hero-card-row"><span>Graduating</span><strong>2027 · CGPA 7.24</strong></div>
+        <div class="hero-card-row"><span>DSA practice</span><strong>400+ problems on LeetCode</strong></div>
+        <div class="hero-card-row"><span>Status</span><strong class="status-open"><i></i> Open to internships</strong></div>
+      </aside>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-band reveal">
+      <div class="stat"><span class="stat-num">400+</span><span class="stat-label">DSA problems solved</span></div>
+      <div class="stat"><span class="stat-num">4,334</span><span class="stat-label">Customers segmented</span></div>
+      <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Simulation outcomes analyzed</span></div>
+      <div class="stat"><span class="stat-num">1</span><span class="stat-label">Peer-reviewed publication</span></div>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section reveal">
-      <h2 class="section-title"><span>01</span> About</h2>
+      <div class="section-head">
+        <span class="kicker">01</span>
+        <h2>About me</h2>
+      </div>
       <div class="about-grid">
         <p>
-          Final-year B.Tech Electronics and Communication Engineering student at
-          Netaji Subhas University of Technology, Delhi. I have peer-reviewed research
-          experience and hands-on work across Python, ML, NLP, LLMs, and RAG.
+          I'm a final-year Electronics and Communication Engineering student at Netaji Subhas
+          University of Technology, Delhi. My work sits where software engineering meets machine
+          learning: building full-stack apps, designing data and retrieval pipelines, and
+          measuring how well AI systems actually perform.
         </p>
         <p>
-          I'm interested in LLM inference, benchmarking, and AI systems engineering,
-          with a focus on making models reliable: grounded answers, measured hallucination
-          rates, and clean deployable services.
+          I co-authored a peer-reviewed study that combined DFT and SCAPS-1D simulation with ML,
+          and I'm currently evaluating how RAG reduces hallucinations compared to baseline LLMs.
+          I'm looking for Software Engineering and AI/ML Engineering roles where I can ship
+          reliable systems.
         </p>
-      </div>
-      <div class="stats">
-        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Device configs simulated</span></div>
-        <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Simulation outcomes analyzed</span></div>
-        <div class="stat"><span class="stat-num">4</span><span class="stat-label">User roles in a full-stack platform</span></div>
-        <div class="stat"><span class="stat-num">7.24</span><span class="stat-label">CGPA / 10</span></div>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section id="experience" class="section reveal">
-      <h2 class="section-title"><span>02</span> Experience & Research</h2>
+      <div class="section-head">
+        <span class="kicker">02</span>
+        <h2>Experience &amp; research</h2>
+      </div>
       <div class="timeline">
 
         <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="date">May 2025 – Jul 2025 · May 2026 – Jul 2026</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Research Intern: Solar Cell Technology & Advanced Materials</h3>
-            <p class="org">NSUT, Delhi</p>
-            <ul>
-              <li>Simulated and benchmarked 50+ photovoltaic device configurations in SCAPS-1D, analyzing bandgap tuning, interface engineering, and defect density.</li>
-              <li>Built a comparison framework across 25+ material and interface combinations, turning simulation data into data-backed device recommendations and technical reports.</li>
-            </ul>
-          </div>
+          <div class="timeline-dot"></div>
+          <p class="date">May 2025 – Jul 2025 · May 2026 – Jul 2026</p>
+          <h3>Research Intern: Solar Cell Technology &amp; Advanced Materials</h3>
+          <p class="org">NSUT, Delhi</p>
+          <ul class="bullets">
+            <li>Simulated and benchmarked 50+ photovoltaic device configurations in SCAPS-1D, analyzing bandgap tuning, interface engineering, and defect density.</li>
+            <li>Built a comparison framework across 25+ material and interface combinations, turning simulation data into data-backed device recommendations.</li>
+          </ul>
         </article>
 
         <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="date">2025</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Peer-Reviewed Publication: Physica Scripta</h3>
-            <p class="org">Co-authored</p>
-            <ul>
-              <li>ML-guided DFT + SCAPS-1D study on CsSnBr-based perovskite solar cells, analyzing 100+ simulation outcomes to optimize hole transport layer (HTL) doping and device performance.</li>
-            </ul>
-            <a class="doi" href="https://doi.org/10.1088/1402-4896/adf3fc" target="_blank" rel="noopener">DOI: 10.1088/1402-4896/adf3fc &rarr;</a>
-          </div>
+          <div class="timeline-dot"></div>
+          <p class="date">2025</p>
+          <h3>Peer-Reviewed Publication: Physica Scripta</h3>
+          <p class="org">Co-author</p>
+          <ul class="bullets">
+            <li>ML-guided DFT + SCAPS-1D study on CsSnBr-based perovskite solar cells, analyzing 100+ simulation outcomes to optimize hole transport layer (HTL) doping.</li>
+          </ul>
+          <a class="doi" href="https://doi.org/10.1088/1402-4896/adf3fc" target="_blank" rel="noopener">doi.org/10.1088/1402-4896/adf3fc &rarr;</a>
         </article>
 
         <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="date">Oct 2024 – Apr 2025</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Logistics Team Leader</h3>
-            <p class="org">MOKSHA & Resonance, NSUT</p>
-            <ul>
-              <li>Led logistics for two university festivals, coordinating resources, timelines, and stakeholders across event teams.</li>
-            </ul>
-          </div>
+          <div class="timeline-dot"></div>
+          <p class="date">Oct 2024 – Apr 2025</p>
+          <h3>Logistics Team Leader</h3>
+          <p class="org">MOKSHA &amp; Resonance, NSUT</p>
+          <ul class="bullets">
+            <li>Led logistics for two university festivals, coordinating resources, timelines, and stakeholders across event teams.</li>
+          </ul>
         </article>
 
         <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="date">Oct 2023 – Nov 2025</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Executive Committee Member</h3>
-            <p class="org">Debating Society, NSUT</p>
-            <ul>
-              <li>Planned events, debates, and public-speaking initiatives for the society.</li>
-            </ul>
-          </div>
+          <div class="timeline-dot"></div>
+          <p class="date">Oct 2023 – Nov 2025</p>
+          <h3>Executive Committee Member</h3>
+          <p class="org">Debating Society, NSUT</p>
+          <ul class="bullets">
+            <li>Planned events, debates, and public-speaking initiatives for the society.</li>
+          </ul>
         </article>
 
       </div>
@@ -130,59 +143,55 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section reveal">
-      <h2 class="section-title"><span>03</span> Projects</h2>
+      <div class="section-head">
+        <span class="kicker">03</span>
+        <h2>Featured projects</h2>
+      </div>
       <div class="projects-grid">
+
+        <article class="card project featured">
+          <div class="card-head">
+            <span class="badge badge-featured">Featured</span>
+            <span class="badge badge-done">Completed</span>
+          </div>
+          <h3>CommerceIQ</h3>
+          <p class="card-sub">AI-Powered Retail Intelligence Platform</p>
+          <p>A full-stack retail analytics platform with an interactive KPI dashboard, customer segmentation, demand forecasting, and an AI business assistant.</p>
+          <ul class="bullets">
+            <li>RFM-based K-Means segmentation of 4,334 customers into 4 clusters (silhouette score 0.3381).</li>
+            <li>Demand forecasting evaluated with MAE 35.90 and RMSE 120.78.</li>
+            <li>Hybrid SQL + RAG pipeline with FastAPI, PostgreSQL, LangChain, and ChromaDB, generating answers through Groq LLMs.</li>
+            <li>Containerized with Docker, connecting a React frontend to FastAPI services.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Scikit-learn</span><span>LangChain</span><span>Docker</span></div>
+        </article>
 
         <article class="card project">
           <div class="card-head">
-            <span class="card-index">PRJ.01</span>
-            <span class="status status-done">Deployed</span>
+            <span class="badge badge-done">Completed</span>
           </div>
           <h3>Kaushal-Konnect</h3>
           <p class="card-sub">Full-Stack Service Booking Platform</p>
-          <p>A service booking and cooperative management platform supporting four user roles: customer, worker, cooperative manager, and administrator.</p>
+          <p>A booking and cooperative management platform with four user roles: customer, worker, manager, and admin.</p>
           <ul class="bullets">
             <li>RESTful APIs with JWT authentication and role-based access control.</li>
-            <li>PostgreSQL integration for secure, role-scoped data access.</li>
             <li>Booking and worker-management workflows, containerized with Docker.</li>
           </ul>
-          <div class="tags">
-            <span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>Docker</span>
-          </div>
+          <div class="tags"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>Docker</span></div>
         </article>
 
         <article class="card project">
           <div class="card-head">
-            <span class="card-index">PRJ.02</span>
-            <span class="status status-done">Completed</span>
-          </div>
-          <h3>AI-Powered Mental Health Support Assistant</h3>
-          <p class="card-sub">NLP Conversational Assistant</p>
-          <p>A conversational assistant built for the Smart India Hackathon. It is designed to complement professional mental healthcare, not replace it.</p>
-          <ul class="bullets">
-            <li>Sentiment analysis and intent detection across 6+ emotional categories.</li>
-            <li>Generates context-aware responses using Hugging Face Transformers.</li>
-          </ul>
-          <div class="tags">
-            <span>Python</span><span>Hugging Face</span><span>Transformers</span><span>NLP</span>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="card-head">
-            <span class="card-index">PRJ.03</span>
-            <span class="status status-wip">In Progress</span>
+            <span class="badge badge-wip">In Progress</span>
           </div>
           <h3>Baseline LLM vs. RAG</h3>
           <p class="card-sub">Reducing Hallucinations in LLM Responses</p>
-          <p>A comparative evaluation framework for baseline LLM and RAG-based responses, measuring factual accuracy, faithfulness, and hallucination rates.</p>
+          <p>A comparative evaluation framework measuring factual accuracy, faithfulness, and hallucination rates for baseline LLM and RAG responses.</p>
           <ul class="bullets">
-            <li>Document ingestion, chunking, embedding, and vector retrieval pipelines.</li>
-            <li>Evaluation across different top-k configurations using DeepEval.</li>
+            <li>Ingestion, chunking, embedding, and vector retrieval pipelines.</li>
+            <li>Evaluation across top-k configurations using DeepEval.</li>
           </ul>
-          <div class="tags">
-            <span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Groq API</span><span>DeepEval</span>
-          </div>
+          <div class="tags"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Groq API</span><span>DeepEval</span></div>
         </article>
 
       </div>
@@ -190,27 +199,30 @@
 
     <!-- SKILLS -->
     <section id="skills" class="section reveal">
-      <h2 class="section-title"><span>04</span> Skills</h2>
+      <div class="section-head">
+        <span class="kicker">04</span>
+        <h2>Skills</h2>
+      </div>
       <div class="skills-grid">
         <div class="skill-group">
           <h4>Languages</h4>
           <div class="tags"><span>C++</span><span>Python</span><span>JavaScript</span><span>SQL</span></div>
         </div>
         <div class="skill-group">
-          <h4>Backend & Web</h4>
-          <div class="tags"><span>FastAPI</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>React.js</span><span>HTML</span><span>CSS</span></div>
+          <h4>Web &amp; Backend</h4>
+          <div class="tags"><span>React.js</span><span>FastAPI</span><span>REST APIs</span><span>JWT</span><span>HTML</span><span>CSS</span></div>
         </div>
         <div class="skill-group">
-          <h4>AI / ML & GenAI</h4>
-          <div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Reinforcement Learning</span><span>Transformers</span><span>LLMs</span><span>RAG</span><span>LangChain</span><span>Hugging Face</span><span>Ollama</span><span>TensorFlow</span><span>Scikit-learn</span></div>
+          <h4>AI / ML &amp; GenAI</h4>
+          <div class="tags"><span>Machine Learning</span><span>NLP</span><span>LLMs</span><span>RAG</span><span>LangChain</span><span>Embeddings</span><span>Vector Search</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Groq API</span></div>
         </div>
         <div class="skill-group">
-          <h4>Databases & Vector Stores</h4>
-          <div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>ChromaDB</span></div>
+          <h4>Databases</h4>
+          <div class="tags"><span>PostgreSQL</span><span>ChromaDB</span></div>
         </div>
         <div class="skill-group">
-          <h4>Tools & Deployment</h4>
-          <div class="tags"><span>Docker</span><span>Git</span><span>GitHub</span><span>Render</span><span>Neon</span></div>
+          <h4>Tools &amp; Deployment</h4>
+          <div class="tags"><span>Docker</span><span>Git</span><span>GitHub</span></div>
         </div>
         <div class="skill-group">
           <h4>Core CS</h4>
@@ -218,18 +230,19 @@
         </div>
       </div>
 
-      <div class="edu-cert">
+      <div class="edu-ach">
         <div class="card">
           <h4>Education</h4>
           <p><strong>B.Tech (ECE)</strong>, Netaji Subhas University of Technology, Delhi</p>
           <p class="muted">Expected 2027 · CGPA 7.24/10</p>
-          <p class="muted">Class XII, Rahul Public School, Rohini: 83.80% (2023)</p>
-          <p class="muted">Class X, Ryan International School, Ghaziabad: 94.80% (2021)</p>
+          <p class="muted">Class XII, Rahul Public School: 83.80% (2023)</p>
+          <p class="muted">Class X, Ryan International School: 94.80% (2021)</p>
         </div>
         <div class="card">
-          <h4>Achievements & Certifications</h4>
+          <h4>Achievements &amp; certifications</h4>
           <ul class="bullets">
-            <li>Best Speaker: DPS Wavecity and Ghaziabad Public School; recognized in the Delhi Debating Circuit.</li>
+            <li>400+ DSA problems solved on <a href="https://leetcode.com/u/Abhishek__Narayan/" target="_blank" rel="noopener">LeetCode</a></li>
+            <li>Best Speaker, DPS Wavecity and Ghaziabad Public School</li>
             <li>Udemy: Complete Full-Stack Web Development Bootcamp</li>
             <li>100 Days of Code: Python Pro Bootcamp</li>
           </ul>
@@ -239,19 +252,22 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section contact reveal">
-      <h2 class="section-title"><span>05</span> Contact</h2>
-      <p class="contact-lead">Open to internships, research collaborations, and interesting AI problems. Let's talk.</p>
-      <div class="contact-links">
-        <a href="mailto:abhishek.narayan.ug23@nsut.ac.in" class="btn btn-primary">Email Me</a>
-        <a href="https://www.linkedin.com/in/abhisheknarayan13" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-        <a href="https://github.com/AbhishekNarayan1307" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+      <div class="contact-box">
+        <h2>Let's build something <span class="gradient-text">together</span></h2>
+        <p>Open to internships, full-time roles, and research collaborations in software engineering and AI/ML.</p>
+        <div class="contact-actions">
+          <a href="mailto:abhishek.narayan.ug23@nsut.ac.in" class="btn btn-primary">Email me</a>
+          <a href="https://www.linkedin.com/in/abhisheknarayan13/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          <a href="https://github.com/AbhishekNarayan1307" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <a href="https://leetcode.com/u/Abhishek__Narayan/" target="_blank" rel="noopener" class="btn btn-outline">LeetCode</a>
+        </div>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <p>&copy; <span id="year"></span> Abhishek Narayan. Built with plain HTML, CSS &amp; JS.</p>
+    <p>&copy; <span id="year"></span> Abhishek Narayan · abhishek.narayan.ug23@nsut.ac.in</p>
   </footer>
 
   <script src="js/main.js"></script>
