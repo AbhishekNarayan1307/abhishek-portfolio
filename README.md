@@ -1,49 +1,53 @@
-# Abhishek Narayan: Portfolio
+# Abhishek Narayan | Software Engineer & AI/ML Engineer
 
-Personal portfolio built with plain HTML, CSS, and JavaScript. No build step or dependencies.
+**Open to Work** — seeking software engineering and AI/ML engineering opportunities, including internships and full-time roles.
 
-Live links: [LinkedIn](https://www.linkedin.com/in/abhisheknarayan13/) · [GitHub](https://github.com/AbhishekNarayan1307) · [LeetCode](https://leetcode.com/u/Abhishek__Narayan/)
+Final-year Electronics and Communication Engineering student at Netaji Subhas University of Technology (NSUT), Delhi. I build full-stack applications and AI systems, with experience across Python, FastAPI, React, machine learning, and retrieval-augmented generation (RAG).
+
+## Portfolio
+
+**[View the live portfolio](https://abhisheknarayanportfolio.vercel.app/)** · [Download resume](assets/Abhishek_Narayan_Resume.pdf)
+
+## Selected work
+
+- **CommerceIQ** — retail intelligence platform with customer segmentation, demand forecasting, and a hybrid SQL + RAG assistant. Built with React, FastAPI, PostgreSQL, scikit-learn, LangChain, and Docker.
+- **Kaushal-Konnect** — service booking and cooperative management platform with customer, worker, manager, and admin roles; JWT authentication and role-based access control.
+- **Baseline LLM vs. RAG** — evaluation framework comparing factual accuracy, faithfulness, and hallucination rates across baseline and RAG responses.
+
+## Skills
+
+**Languages:** C++, Python, JavaScript, SQL<br>
+**Web & backend:** React, FastAPI, REST APIs, JWT, HTML, CSS<br>
+**AI/ML:** Machine learning, NLP, LLMs, RAG, LangChain, embeddings, vector search, scikit-learn, Pandas, NumPy<br>
+**Data & tools:** PostgreSQL, ChromaDB, Docker, Git, GitHub<br>
+**Computer science:** Data structures and algorithms, OOP, DBMS, operating systems, computer networks
+
+## Experience & research
+
+- **Research Intern, Solar Cell Technology & Advanced Materials — NSUT:** simulated and benchmarked 50+ photovoltaic device configurations in SCAPS-1D and compared 25+ material and interface combinations.
+- **Peer-reviewed publication — Physica Scripta (2025):** co-authored an ML-guided DFT and SCAPS-1D study of CsSnBr-based perovskite solar cells. [Read the paper](https://doi.org/10.1088/1402-4896/adf3fc)
+
+## Education
+
+**B.Tech, Electronics and Communication Engineering** — Netaji Subhas University of Technology, Delhi<br>
+Expected 2027 · CGPA 7.24/10
+
+## Contact & profiles
+
+[LinkedIn](https://www.linkedin.com/in/abhisheknarayan13/) · [GitHub](https://github.com/AbhishekNarayan1307) · [LeetCode](https://leetcode.com/u/Abhishek__Narayan/) · [Email](mailto:abhishek.narayan.ug23@nsut.ac.in)
 
 ## Run locally
 
-1. Open this folder in VS Code (`File > Open Folder`).
-2. Install the **Live Server** extension, then right-click `index.html` and choose **Open with Live Server**.
-3. Or double-click `index.html` to open it in a browser.
+This is a static site built with HTML, CSS, and JavaScript; no build step or package installation is required. Open `index.html` in a browser, or use the Live Server extension in VS Code for local development.
 
-## Structure
+## Project structure
 
-```
-abhishek-portfolio/
-├── index.html            # All content and sections
-├── css/style.css         # Theme, layout, responsive rules
-├── js/main.js            # Navbar, mobile menu, scroll reveal
+```text
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
 └── assets/
     └── Abhishek_Narayan_Resume.pdf
 ```
-
-## Theme
-
-| Token | Hex | Used for |
-|---|---|---|
-| White / Card | `#FFFFFF` | Background, cards |
-| Light Grey | `#F1F5F9` | Skill panels, tags |
-| Royal Blue | `#2563EB` | Primary buttons, accents |
-| Sky Blue | `#38BDF8` | Gradients, bullet dots |
-| Navy | `#0F172A` | Headings, body emphasis |
-| Slate | `#64748B` | Body text |
-| Border | `#E2E8F0` | Dividers, card outlines |
-| Pale Blue | `#EFF6FF` | Highlights, featured card |
-| Emerald | `#10B981` | Status and "Completed" badges |
-
-All colors are CSS variables at the top of `css/style.css`.
-
-## Updating
-
-- **Projects:** each project is an `<article class="card project">` block in `index.html`. Change the badge from `In Progress` to `Completed` when it's done.
-- **Resume:** replace `assets/Abhishek_Narayan_Resume.pdf` with the new compiled PDF, keeping the same filename.
-- **Links:** LinkedIn, GitHub, and LeetCode appear in the hero, the contact section, and the footer.
-
-## Deploy free
-
-- **GitHub Pages:** repo Settings > Pages > deploy from `main` branch, root folder.
-- **Netlify / Vercel:** drag the folder into the dashboard or connect the repo.
