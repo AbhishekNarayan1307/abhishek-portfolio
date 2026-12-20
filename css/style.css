@@ -536,6 +536,10 @@ ul { list-style: none; }
   margin-top: -0.4rem;
 }
 .project > p:not(.card-sub) { color: var(--slate); font-size: 0.95rem; }
+.project-demo-wrap { margin-top: 0.25rem; }
+.project-demo { text-decoration: none; }
+.project-demo:hover { color: var(--white); }
+.project-demo:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 
 .bullets { display: flex; flex-direction: column; gap: 0.5rem; }
 .bullets li {

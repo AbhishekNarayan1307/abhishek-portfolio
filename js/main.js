@@ -43,7 +43,7 @@ const projectDetails = {
   commerceiq: {
     index: "01 / 03",
     title: "CommerceIQ",
-    subtitle: "AI-Powered Retail Intelligence Platform",
+    subtitle: "Intelligent Retail Analytics Platform",
     summary: "A full-stack retail analytics workspace for KPI exploration, customer segmentation, demand forecasting, and natural-language business queries.",
     image: "assets/projects/commerceiq.png",
     imageAlt: "CommerceIQ retail intelligence dashboard with sales KPIs, revenue chart, navigation and AI assistant panel",
@@ -86,6 +86,7 @@ const projectDetails = {
     title: "Kaushal-Konnect",
     subtitle: "Full-Stack Service Booking & Cooperative Management Platform",
     summary: "A service marketplace and cooperative platform supporting customer bookings, worker operations, cooperative management, and administration.",
+    demoUrl: "https://kaushal-konnect-frontend.onrender.com",
     image: "assets/projects/kaushal-konnect.png",
     imageAlt: "Kaushal-Konnect customer dashboard showing service search, booking metrics, and available services",
     imageCaption: "Customer dashboard — service discovery, location and budget filters, and booking overview.",
@@ -176,6 +177,9 @@ function renderProjectDetails(project) {
   document.getElementById("projectDialogTitle").textContent = project.title;
   document.getElementById("projectDialogSubtitle").textContent = project.subtitle;
   document.getElementById("projectDialogSummary").textContent = project.summary;
+  const demo = document.getElementById("projectDialogDemo");
+  demo.hidden = !project.demoUrl;
+  if (project.demoUrl) demo.querySelector("a").href = project.demoUrl;
   document.getElementById("projectProblem").textContent = project.problem;
   document.getElementById("projectOverview").textContent = project.overview;
   document.getElementById("projectArchitectureNote").textContent = project.architectureNote;
@@ -245,7 +249,7 @@ document.querySelectorAll(".project").forEach((card) => {
   const trigger = card.querySelector(".project-details-trigger");
   trigger.addEventListener("click", () => openProjectDialog(trigger.dataset.project));
   card.addEventListener("click", (event) => {
-    if (!event.target.closest(".project-details-trigger")) openProjectDialog(trigger.dataset.project);
+    if (!event.target.closest(".project-details-trigger, .project-demo")) openProjectDialog(trigger.dataset.project);
   });
   card.addEventListener("keydown", (event) => {
     if (event.target === card && (event.key === "Enter" || event.key === " ")) {
