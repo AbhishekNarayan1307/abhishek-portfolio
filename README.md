@@ -6,7 +6,7 @@ Final-year Electronics and Communication Engineering student at Netaji Subhas Un
 
 ## Portfolio
 
-**[View the live portfolio](https://abhisheknarayanportfolio.vercel.app/)** · [Download resume](assets/Abhishek_Narayan_Resume.pdf)
+**[View the live portfolio](https://abhisheknarayanportfolio.vercel.app/)** · [Download resume](assets/Abhishek_WDTechResume_Dec26.pdf)
 
 ## Selected work
 
@@ -49,5 +49,5 @@ This is a static site built with HTML, CSS, and JavaScript; no build step or pac
 ├── js/
 │   └── main.js
 └── assets/
-    └── Abhishek_Narayan_Resume.pdf
+    └── Abhishek_WDTechResume_Dec26.pdf
 ```

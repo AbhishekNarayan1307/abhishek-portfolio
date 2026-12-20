@@ -23,7 +23,7 @@
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-      <a href="assets/Abhishek_Narayan_Resume.pdf" download class="nav-cta">Resume</a>
+      <a href="assets/Abhishek_WDTechResume_Dec26.pdf" target="_blank" rel="noopener" class="nav-cta">Resume Preview</a>
     </nav>
   </header>
 
@@ -41,7 +41,8 @@
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="assets/Abhishek_Narayan_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+          <a href="assets/Abhishek_WDTechResume_Dec26.pdf" class="btn btn-outline" target="_blank" rel="noopener">Preview Resume</a>
+          <a href="assets/Abhishek_WDTechResume_Dec26.pdf" class="btn btn-outline" download="Abhishek_Narayan_Resume.pdf">Download Resume</a>
         </div>
         <div class="socials">
           <a href="https://www.linkedin.com/in/abhisheknarayan13/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
@@ -54,16 +55,16 @@
         <div class="hero-card-row"><span>Currently</span><strong>B.Tech ECE, NSUT</strong></div>
         <div class="hero-card-row"><span>Graduating</span><strong>2027 · CGPA 7.24</strong></div>
         <div class="hero-card-row"><span>DSA practice</span><strong>400+ problems on LeetCode</strong></div>
-          <div class="hero-card-row"><span>Status</span><strong class="status-open"><i></i> Open to Work</strong></div>
+        <div class="hero-card-row"><span>Status</span><strong class="status-open"><i></i> Open to Work</strong></div>
       </aside>
     </section>
 
     <!-- STATS -->
     <section class="stats-band reveal">
+      <div class="stat"><span class="stat-num">Full-stack</span><span class="stat-label">React · FastAPI · PostgreSQL</span></div>
+      <div class="stat"><span class="stat-num">AI / ML</span><span class="stat-label">LLMs · RAG · model evaluation</span></div>
       <div class="stat"><span class="stat-num">400+</span><span class="stat-label">DSA problems solved</span></div>
-      <div class="stat"><span class="stat-num">4,334</span><span class="stat-label">Customers segmented</span></div>
-      <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Simulation outcomes analyzed</span></div>
-      <div class="stat"><span class="stat-num">1</span><span class="stat-label">Peer-reviewed publication</span></div>
+      <div class="stat"><span class="stat-num">Research</span><span class="stat-label">Peer-reviewed publication</span></div>
     </section>
 
     <!-- ABOUT -->
@@ -149,7 +150,7 @@
       </div>
       <div class="projects-grid">
 
-        <article class="card project featured">
+        <article class="card project featured" tabindex="0" aria-label="CommerceIQ project. Activate to view details.">
           <div class="card-head">
             <span class="badge badge-featured">Featured</span>
             <span class="badge badge-done">Completed</span>
@@ -164,9 +165,10 @@
             <li>Containerized with Docker, connecting a React frontend to FastAPI services.</li>
           </ul>
           <div class="tags"><span>Python</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Scikit-learn</span><span>LangChain</span><span>Docker</span></div>
+          <button class="project-details-trigger" type="button" data-project="commerceiq">View project details <span aria-hidden="true">↗</span></button>
         </article>
 
-        <article class="card project">
+        <article class="card project" tabindex="0" aria-label="Kaushal-Konnect project. Activate to view details.">
           <div class="card-head">
             <span class="badge badge-done">Completed</span>
           </div>
@@ -178,9 +180,10 @@
             <li>Booking and worker-management workflows, containerized with Docker.</li>
           </ul>
           <div class="tags"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>Docker</span></div>
+          <button class="project-details-trigger" type="button" data-project="kaushal">View project details <span aria-hidden="true">↗</span></button>
         </article>
 
-        <article class="card project">
+        <article class="card project" tabindex="0" aria-label="Baseline LLM versus RAG project. Activate to view details.">
           <div class="card-head">
             <span class="badge badge-wip">In Progress</span>
           </div>
@@ -192,10 +195,66 @@
             <li>Evaluation across top-k configurations using DeepEval.</li>
           </ul>
           <div class="tags"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Groq API</span><span>DeepEval</span></div>
+          <button class="project-details-trigger" type="button" data-project="rag">View project details <span aria-hidden="true">↗</span></button>
         </article>
 
       </div>
     </section>
+
+    <dialog class="project-dialog" id="projectDialog" aria-labelledby="projectDialogTitle">
+      <div class="project-dialog-bar">
+        <button class="project-dialog-back" id="projectDialogBack" type="button">← All projects</button>
+        <span class="project-dialog-brand">ABHISHEK NARAYAN <span>/ PROJECTS</span></span>
+        <button class="project-dialog-close" type="button" aria-label="Close project details">&times;</button>
+      </div>
+      <div class="project-dialog-content">
+        <header class="project-dialog-intro">
+          <div class="project-dialog-heading">
+            <p class="project-dialog-index" id="projectDialogIndex"></p>
+            <h2 id="projectDialogTitle"></h2>
+            <p class="project-dialog-subtitle" id="projectDialogSubtitle"></p>
+          </div>
+          <p class="project-dialog-summary" id="projectDialogSummary"></p>
+        </header>
+        <section class="project-gallery" aria-label="Project screenshot gallery">
+          <div class="project-gallery-image-wrap">
+            <img id="projectDialogImage" alt="">
+            <span class="project-gallery-counter" id="projectGalleryCounter">01 / 01</span>
+          </div>
+          <p class="project-gallery-caption" id="projectGalleryCaption"></p>
+        </section>
+        <div class="project-detail-grid">
+          <section class="project-detail-section project-detail-overview">
+            <p class="project-detail-label">01 / Context</p>
+            <h3 id="projectProblemTitle">Problem &amp; overview</h3>
+            <p id="projectProblem"></p>
+            <p id="projectOverview"></p>
+          </section>
+          <section class="project-detail-section">
+            <p class="project-detail-label">02 / Engineering</p>
+            <h3>Key features &amp; implementation</h3>
+            <ul class="project-feature-list" id="projectFeatures"></ul>
+          </section>
+          <section class="project-detail-section project-architecture-section">
+            <p class="project-detail-label">03 / System design</p>
+            <h3>Technical architecture</h3>
+            <p class="project-architecture-note" id="projectArchitectureNote"></p>
+            <div class="project-architecture" id="projectArchitecture" aria-label="Project workflow"></div>
+          </section>
+          <section class="project-detail-section project-results-section">
+            <p class="project-detail-label">04 / Evidence</p>
+            <h3>Results &amp; achievements</h3>
+            <div class="project-metrics" id="projectMetrics"></div>
+            <p class="project-results-note" id="projectResultsNote"></p>
+          </section>
+          <section class="project-detail-section project-stack-section">
+            <p class="project-detail-label">05 / Tools</p>
+            <h3>Technology stack</h3>
+            <div class="project-stack-grid" id="projectStackGrid"></div>
+          </section>
+        </div>
+      </div>
+    </dialog>
 
     <!-- SKILLS -->
     <section id="skills" class="section reveal">
